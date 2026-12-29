@@ -18,12 +18,14 @@ Use this skill when the user asks for dividend events for Indian listed stocks. 
 Help text:
 
 ```text
-Usage: $indian-dividends CODE[,CODE...] [NSE|BSE] [DD-MM-YYYY|DD-MON-YYYY|Q1 YYYY|Q2 YYYY|Q3 YYYY|Q4 YYYY]
-Examples:
-  $indian-dividends TCS
-  $indian-dividends TCS,INFY NSE 15-08-2026
-  $indian-dividends 500325 BSE Q1 2026
-  $indian-dividends --help
+Skill: indian-dividends
+Inputs: CODE[,CODE...] [NSE|BSE] [DD-MM-YYYY|DD-MON-YYYY|Q1 YYYY|Q2 YYYY|Q3 YYYY|Q4 YYYY]
+Examples of inputs:
+  TCS
+  TCS,INFY NSE 15-08-2026
+  500325 BSE Q1 2026
+  help
+Use your AI tool's supported method to invoke or request this skill; these examples are inputs, not tool-specific commands.
 No time: rolling one year ending today.
 Date: the Indian financial-year quarter containing the supplied date.
 Quarter: Indian financial-year quarter; Q1 starts in April of the stated year.
